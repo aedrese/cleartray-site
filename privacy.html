@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — ClearTray</title>
+<meta name="description" content="How ClearTray handles your data: forwarded customer inquiries, zero password sharing, AI-drafted replies you approve yourself, and how to delete your account." />
+<link rel="icon" href="/assets/cleartray-logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{--ink:#0b1730;--navy:#12244a;--body:#46536b;--muted:#6b7790;--line:#e4e8ef;--slate:#f5f7fa;--mint:#5fd3a5;--accent:#0e9f6e;--accent-dark:#0a7d57;--accent-soft:#e8f7f0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Inter,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.brand{font-family:"Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.02em}
+  a{color:var(--accent-dark)}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;max-width:1180px}
+  .brand{display:inline-flex;align-items:center;gap:11px;font-weight:800;font-size:20px;text-decoration:none;color:var(--ink)}
+  .brand img{width:36px;height:36px;border-radius:10px;display:block}
+  .brand span.tld{color:var(--accent-dark);font-weight:700}
+  .nav-links{display:flex;gap:26px;list-style:none}
+  .nav-links a{text-decoration:none;font-size:15px;font-weight:500;color:var(--body)}
+  .nav-links a.active{color:var(--ink);font-weight:700}
+  .hero{background:radial-gradient(700px 360px at 90% -20%,rgba(95,211,165,.22),transparent 60%),linear-gradient(135deg,#0b1730,#12244a);color:#fff;padding:60px 0 56px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0b1730;background:var(--mint);padding:6px 12px;border-radius:999px}
+  .hero h1{font-size:44px;line-height:1.1;font-weight:800;margin:18px 0 12px}
+  .hero .slogan{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:19px;font-weight:700;color:#fff;padding-left:14px;border-left:4px solid var(--mint);line-height:1.35;margin-bottom:12px}
+  .hero .updated{color:#b9c4d8;font-size:14.5px}
+  main.doc{padding:48px 0 64px}
+  .doc h2{font-size:24px;font-weight:800;margin:38px 0 12px;padding-top:6px}
+  .doc h3{font-size:18px;font-weight:700;margin:22px 0 8px}
+  .doc p{color:var(--body);margin:0 0 14px;font-size:16.5px}
+  .doc ul,.doc ol{color:var(--body);margin:0 0 16px 22px;font-size:16.5px}
+  .doc li{margin:0 0 8px}
+  .doc strong{color:var(--ink)}
+  .callout{background:var(--accent-soft);border:1px solid #c9ecd9;border-left:4px solid var(--mint);border-radius:12px;padding:16px 18px;margin:18px 0 22px;color:#0d4a35}
+  .callout p{color:#0d4a35;margin:0}
+  .card{background:var(--slate);border:1px solid var(--line);border-radius:16px;padding:22px 22px 8px;margin:18px 0}
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0 8px}
+  .plan{border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff}
+  .plan h3{margin:0 0 4px}
+  .plan .price{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:800;font-size:30px;letter-spacing:-.02em}
+  .plan .price small{font-size:15px;color:var(--muted);font-weight:600}
+  .plan .trial{display:inline-block;margin-top:8px;background:var(--mint);color:#0b1730;font-weight:800;font-size:12.5px;padding:4px 10px;border-radius:999px}
+  details{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 12px;background:#fff}
+  details[open]{background:var(--slate)}
+  summary{cursor:pointer;font-weight:700;font-size:17px;color:var(--ink);font-family:"Plus Jakarta Sans",Inter,sans-serif}
+  details p,details ol,details ul{margin-top:10px;margin-bottom:4px}
+  .contact-card{background:linear-gradient(135deg,#0b1730,#12244a);color:#fff;border-radius:18px;padding:28px;margin:10px 0 20px}
+  .contact-card h2{color:#fff;margin:0 0 8px;font-size:24px}
+  .contact-card p{color:#c9d3e4}
+  .contact-card a.mail{display:inline-block;margin-top:6px;background:var(--mint);color:#0b1730;font-weight:800;text-decoration:none;padding:12px 20px;border-radius:10px;font-size:17px}
+  footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
+  footer .wrap{max-width:1180px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  footer .foot-slogan{display:block;margin-top:4px;font-weight:700;color:var(--ink);font-family:"Plus Jakarta Sans",Inter,sans-serif}
+  footer a{color:var(--accent-dark);text-decoration:none;font-weight:600}
+  footer .foot-links{display:flex;gap:18px;flex-wrap:wrap}
+  @media (max-width:640px){.hero h1{font-size:34px}.plans{grid-template-columns:1fr}.nav-links{gap:16px}.nav-links li.home{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <img src="/assets/cleartray-logo.png" alt="ClearTray logo" width="36" height="36" />
+      ClearTray<span class="tld">.ca</span>
+    </a>
+    <ul class="nav-links">
+      <li class="home"><a href="/">Home</a></li>
+      <li><a href="/privacy" class="active">Privacy Policy</a></li>
+      <li><a href="/terms">Terms</a></li>
+      <li><a href="/support">Support</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">ClearTray</span>
+    <h1>Privacy Policy</h1>
+    <p class="slogan">Fast replies, drafted for you — sent only by you.</p>
+    <p class="updated">Last updated: December 21, 2026</p>
+  </div>
+</section>
+
+<main class="doc">
+  <div class="wrap">
+
+    <p>This Privacy Policy explains how ClearTray ("ClearTray", "we", "us") collects, uses, stores, and deletes information when you use the ClearTray website (<a href="https://cleartray.ca">cleartray.ca</a>), the ClearTray mobile app, and related services (together, the "Service"). ClearTray is operated from Ontario, Canada.</p>
+
+    <div class="callout"><p><strong>The short version:</strong> ClearTray never asks for your email password. You choose to auto-forward customer inquiries to your private ClearTray address. ClearTray uses AI to sort those inquiries and draft replies, and <strong>you review and approve every reply yourself</strong> before anything is sent. We never sell your data.</p></div>
+
+    <h2>1. Information we process</h2>
+    <h3>Account information</h3>
+    <ul>
+      <li><strong>Business name</strong> you enter when you sign up, used to personalise your workspace, your private forwarding address (for example, <em>your-business@cleartray.ca</em>), and the sign-off on drafted replies.</li>
+      <li><strong>Account email address</strong> and a securely hashed password used to sign in to your ClearTray account.</li>
+      <li><strong>Plan and trial status</strong> (Solo, Starter or Premium, 7-day free trial status). Payment card details are handled by our payment processor and are not stored on ClearTray servers.</li>
+    </ul>
+    <h3>Forwarded customer inquiry emails</h3>
+    <ul>
+      <li>Customer inquiry and quote-request emails that you choose to forward to your ClearTray address, including the sender's name and email address, subject, message content, and any details such as location or phone number the customer included.</li>
+      <li>ClearTray only receives the emails you forward. Your other personal and internal emails stay in your own inbox.</li>
+    </ul>
+    <h3>Drafted replies and activity</h3>
+    <ul>
+      <li>Replies drafted for each inquiry, any edits you make, the tone you select, and whether and when you tapped <strong>Approve &amp; Send</strong>.</li>
+      <li>Alerts and basic usage statistics shown in the app (for example, leads received and replies sent).</li>
+      <li>For Premium scheduling, proposed and confirmed appointment details related to forwarded inquiries.</li>
+    </ul>
+    <h3>Technical information</h3>
+    <ul>
+      <li>Standard technical data needed to run and secure the Service, such as sign-in session tokens, device type, and server logs (IP address, time, and request details).</li>
+    </ul>
+
+    <h2>2. Zero email password sharing</h2>
+    <p>ClearTray works through <strong>email auto-forwarding only</strong>. You keep your existing business inbox and turn on forwarding in your own email provider (such as Gmail, Outlook, or iCloud) so copies of customer inquiries arrive at your private ClearTray address. We never ask for, collect, or store your email password, and you can pause or turn off forwarding at any time from your own email settings.</p>
+
+    <h2>3. How AI drafts replies</h2>
+    <p>ClearTray uses automated AI processing to sort forwarded inquiries (for example, urgent jobs, quote requests, and non-customer mail) and to draft suggested replies in your business's tone. Drafts are prepared for <strong>your review</strong>. Nothing is sent to your customer until <strong>you</strong>, the business owner, review the draft, edit it if you wish, and tap <strong>Approve &amp; Send</strong>. You stay in control of every outgoing reply.</p>
+
+    <h2>4. How we use information</h2>
+    <ul>
+      <li>To provide the Service: receive forwarded inquiries, sort them, draft replies, show alerts, and send replies that you approve.</li>
+      <li>To manage your account, trial, and subscription.</li>
+      <li>To provide support when you contact us.</li>
+      <li>To keep the Service secure and prevent abuse.</li>
+    </ul>
+    <p>We do not use your forwarded customer emails or drafted replies to build advertising profiles.</p>
+
+    <h2>5. We never sell your data</h2>
+    <p><strong>ClearTray never sells, rents, or trades your personal information or your customers' information.</strong> We share information only with trusted service providers who help us run the Service (for example, hosting, email delivery, AI processing, and payment processing), only as needed to provide the Service and under confidentiality obligations, or where required by law.</p>
+
+    <h2>6. Data retention</h2>
+    <ul>
+      <li>Account information is kept while your account is active.</li>
+      <li>Forwarded inquiries, drafted replies, and related activity are kept while your account is active so you can review your inbox history.</li>
+      <li>When you delete your account, we delete your account information, forwarded inquiries, drafted replies, and related data within <strong>30 days</strong>, except limited records we are required to keep for legal, tax, accounting, or fraud-prevention purposes.</li>
+      <li>You can stop new inquiries from reaching ClearTray at any time by turning off auto-forwarding in your email provider.</li>
+    </ul>
+
+    <h2>7. Account &amp; data deletion</h2>
+    <div class="card">
+      <p><strong>You can delete your ClearTray account and associated data at any time.</strong></p>
+      <ol>
+        <li>Email <a href="mailto:hello@cleartray.ca?subject=Account%20Deletion%20Request">hello@cleartray.ca</a> from the email address on your ClearTray account with the subject <strong>"Account Deletion Request"</strong>.</li>
+        <li>We will verify the request and delete your account, forwarded inquiries, drafted replies, and related data within 30 days, then confirm by email.</li>
+        <li>Turn off auto-forwarding in your email provider so no further copies are sent to ClearTray.</li>
+      </ol>
+      <p>You may also email us to request a copy of your data or to ask us to correct it.</p>
+    </div>
+
+    <h2>8. Security</h2>
+    <p>We use reasonable technical and organisational safeguards to protect information, including encrypted connections (HTTPS) and hashed passwords. No method of transmission or storage is completely secure, but we work to protect your information and limit access to what is needed to run the Service.</p>
+
+    <h2>9. Your privacy rights</h2>
+    <p>Depending on where you live, you may have rights to access, correct, or delete your personal information, or to withdraw consent. To exercise these rights, contact <a href="mailto:hello@cleartray.ca">hello@cleartray.ca</a>. Canadian users may also contact the Office of the Privacy Commissioner of Canada.</p>
+
+    <h2>10. Children's privacy</h2>
+    <p>ClearTray is a business tool and is not directed to children under 13. We do not knowingly collect personal information from children.</p>
+
+    <h2>11. Changes to this policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will post the updated version on this page and revise the "Last updated" date above.</p>
+
+    <h2>12. Contact us</h2>
+    <p>Questions about privacy? Email <a href="mailto:hello@cleartray.ca">hello@cleartray.ca</a> or visit our <a href="/support">Support</a> page. See also our <a href="/terms">Terms of Service</a>.</p>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 ClearTray.ca · Done-for-you email management &amp; appointment scheduling<span class="foot-slogan">Fast replies, drafted for you — sent only by you.</span></div>
+    <div class="foot-links"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a><a href="/support">Support</a><a href="mailto:hello@cleartray.ca">hello@cleartray.ca</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

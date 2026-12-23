@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Support — ClearTray</title>
+<meta name="description" content="ClearTray support and help: email auto-forwarding, Approve & Send, free trial and cancellation, and account deletion. Contact hello@cleartray.ca." />
+<link rel="icon" href="/assets/cleartray-logo.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{--ink:#0b1730;--navy:#12244a;--body:#46536b;--muted:#6b7790;--line:#e4e8ef;--slate:#f5f7fa;--mint:#5fd3a5;--accent:#0e9f6e;--accent-dark:#0a7d57;--accent-soft:#e8f7f0}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Inter,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.brand{font-family:"Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.02em}
+  a{color:var(--accent-dark)}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:72px;max-width:1180px}
+  .brand{display:inline-flex;align-items:center;gap:11px;font-weight:800;font-size:20px;text-decoration:none;color:var(--ink)}
+  .brand img{width:36px;height:36px;border-radius:10px;display:block}
+  .brand span.tld{color:var(--accent-dark);font-weight:700}
+  .nav-links{display:flex;gap:26px;list-style:none}
+  .nav-links a{text-decoration:none;font-size:15px;font-weight:500;color:var(--body)}
+  .nav-links a.active{color:var(--ink);font-weight:700}
+  .hero{background:radial-gradient(700px 360px at 90% -20%,rgba(95,211,165,.22),transparent 60%),linear-gradient(135deg,#0b1730,#12244a);color:#fff;padding:60px 0 56px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0b1730;background:var(--mint);padding:6px 12px;border-radius:999px}
+  .hero h1{font-size:44px;line-height:1.1;font-weight:800;margin:18px 0 12px}
+  .hero .slogan{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:19px;font-weight:700;color:#fff;padding-left:14px;border-left:4px solid var(--mint);line-height:1.35;margin-bottom:12px}
+  .hero .updated{color:#b9c4d8;font-size:14.5px}
+  main.doc{padding:48px 0 64px}
+  .doc h2{font-size:24px;font-weight:800;margin:38px 0 12px;padding-top:6px}
+  .doc h3{font-size:18px;font-weight:700;margin:22px 0 8px}
+  .doc p{color:var(--body);margin:0 0 14px;font-size:16.5px}
+  .doc ul,.doc ol{color:var(--body);margin:0 0 16px 22px;font-size:16.5px}
+  .doc li{margin:0 0 8px}
+  .doc strong{color:var(--ink)}
+  .callout{background:var(--accent-soft);border:1px solid #c9ecd9;border-left:4px solid var(--mint);border-radius:12px;padding:16px 18px;margin:18px 0 22px;color:#0d4a35}
+  .callout p{color:#0d4a35;margin:0}
+  .card{background:var(--slate);border:1px solid var(--line);border-radius:16px;padding:22px 22px 8px;margin:18px 0}
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0 8px}
+  .plan{border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff}
+  .plan h3{margin:0 0 4px}
+  .plan .price{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:800;font-size:30px;letter-spacing:-.02em}
+  .plan .price small{font-size:15px;color:var(--muted);font-weight:600}
+  .plan .trial{display:inline-block;margin-top:8px;background:var(--mint);color:#0b1730;font-weight:800;font-size:12.5px;padding:4px 10px;border-radius:999px}
+  details{border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:0 0 12px;background:#fff}
+  details[open]{background:var(--slate)}
+  summary{cursor:pointer;font-weight:700;font-size:17px;color:var(--ink);font-family:"Plus Jakarta Sans",Inter,sans-serif}
+  details p,details ol,details ul{margin-top:10px;margin-bottom:4px}
+  .contact-card{background:linear-gradient(135deg,#0b1730,#12244a);color:#fff;border-radius:18px;padding:28px;margin:10px 0 20px}
+  .contact-card h2{color:#fff;margin:0 0 8px;font-size:24px}
+  .contact-card p{color:#c9d3e4}
+  .contact-card a.mail{display:inline-block;margin-top:6px;background:var(--mint);color:#0b1730;font-weight:800;text-decoration:none;padding:12px 20px;border-radius:10px;font-size:17px}
+  footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
+  footer .wrap{max-width:1180px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  footer .foot-slogan{display:block;margin-top:4px;font-weight:700;color:var(--ink);font-family:"Plus Jakarta Sans",Inter,sans-serif}
+  footer a{color:var(--accent-dark);text-decoration:none;font-weight:600}
+  footer .foot-links{display:flex;gap:18px;flex-wrap:wrap}
+  @media (max-width:640px){.hero h1{font-size:34px}.plans{grid-template-columns:1fr}.nav-links{gap:16px}.nav-links li.home{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="/">
+      <img src="/assets/cleartray-logo.png" alt="ClearTray logo" width="36" height="36" />
+      ClearTray<span class="tld">.ca</span>
+    </a>
+    <ul class="nav-links">
+      <li class="home"><a href="/">Home</a></li>
+      <li><a href="/privacy">Privacy Policy</a></li>
+      <li><a href="/terms">Terms</a></li>
+      <li><a href="/support" class="active">Support</a></li>
+    </ul>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow">ClearTray</span>
+    <h1>Support</h1>
+    <p class="slogan">Fast replies, drafted for you — sent only by you.</p>
+    <p class="updated">Help with setup, your trial, and your account</p>
+  </div>
+</section>
+
+<main class="doc">
+  <div class="wrap">
+
+    <div class="contact-card">
+      <h2>We're here to help</h2>
+      <p>Questions about setup, your trial, or your account? Email us and we'll get back to you.</p>
+      <a class="mail" href="mailto:hello@cleartray.ca">Email hello@cleartray.ca</a>
+    </div>
+
+    <h2>Quick answers</h2>
+
+    <details open>
+      <summary>How does email auto-forwarding work with zero passwords?</summary>
+      <p>You keep your existing business inbox and email address. In your email provider's settings (Gmail, Outlook / Microsoft 365, iCloud, or your web host), you turn on auto-forwarding to your private ClearTray address, shown in the app under <strong>Email Auto-Forwarding Setup</strong>. Copies of customer inquiries then appear in ClearTray.</p>
+      <ul>
+        <li>You never share your email password with ClearTray.</li>
+        <li>Your customers keep emailing your normal business address.</li>
+        <li>Original emails stay in your inbox, and you can pause or turn off forwarding in seconds.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>How does Approve &amp; Send work?</summary>
+      <p>When a forwarded inquiry arrives, ClearTray sorts it and drafts a reply. Open the lead in your Inbox, review the draft, choose a tone (Friendly, Direct, or Quote), and edit anything you like. When you're happy, tap <strong>Approve &amp; Send</strong>. Nothing is ever sent to your customer until you approve it yourself.</p>
+    </details>
+
+    <details>
+      <summary>How does the 7-day free trial and cancellation work?</summary>
+      <p>Every new account starts with a <strong>7-Day Free Trial · $0 Today</strong>. After the trial, plans are <strong>$59.99 CAD/mo</strong> for Solo (1–2 person shops), <strong>$149 CAD/mo</strong> for Starter (Email Only) or <strong>$249 CAD/mo</strong> for Premium (Email + Scheduling). Monthly drafted-reply limits: Solo includes up to <strong>30</strong> AI-drafted customer replies per month, Starter up to <strong>150</strong> per month, and Premium <strong>unlimited</strong> per month. You can cancel anytime — if you cancel before the trial ends, you won't be charged. To cancel, email <a href="mailto:hello@cleartray.ca?subject=Cancel%20Subscription">hello@cleartray.ca</a>.</p>
+    </details>
+
+    <details>
+      <summary>How do I request account deletion?</summary>
+      <p>Email <a href="mailto:hello@cleartray.ca?subject=Account%20Deletion%20Request">hello@cleartray.ca</a> from the email address on your ClearTray account with the subject <strong>"Account Deletion Request"</strong>. We'll verify your request and delete your account, forwarded inquiries, drafted replies, and related data within 30 days, then confirm by email. Please also turn off auto-forwarding in your email provider. See our <a href="/privacy">Privacy Policy</a> for details.</p>
+    </details>
+
+    <details>
+      <summary>Why isn't a forwarded email showing up in ClearTray?</summary>
+      <p>Check that forwarding is turned on in your email provider and points to the exact ClearTray address shown in the app. Some providers (such as Gmail) ask you to confirm forwarding with a code first — enter that code in the app when prompted. You can also tap <strong>Send a Test Inquiry</strong> or <strong>Check Connection</strong> in Email Auto-Forwarding Setup.</p>
+    </details>
+
+    <h2>More help</h2>
+    <p>Read our <a href="/privacy">Privacy Policy</a> and <a href="/terms">Terms of Service</a>, or email <a href="mailto:hello@cleartray.ca">hello@cleartray.ca</a>.</p>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 ClearTray.ca · Done-for-you email management &amp; appointment scheduling<span class="foot-slogan">Fast replies, drafted for you — sent only by you.</span></div>
+    <div class="foot-links"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a><a href="/support">Support</a><a href="mailto:hello@cleartray.ca">hello@cleartray.ca</a></div>
+  </div>
+</footer>
+
+</body>
+</html>

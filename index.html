@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ClearTray.ca — Done-for-You Email Management &amp; Appointment Scheduling</title>
+<meta name="description" content="Fast replies, drafted for you — sent only by you. ClearTray provides done-for-you email management and appointment scheduling for busy small businesses in Durham Region, Pickering, Ajax and across Canada." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#0b1730; --navy:#12244a; --body:#46536b; --muted:#6b7790;
+    --line:#e4e8ef; --slate:#f5f7fa; --white:#fff;
+    --accent:#0e9f6e; --accent-dark:#0a7d57; --accent-soft:#e8f7f0;
+    --shadow:0 24px 60px -24px rgba(11,23,48,.28);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Inter,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.brand{font-family:"Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.02em}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:.15s}
+  .btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 24px -10px rgba(14,159,110,.7)}
+  .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-dark);background:var(--accent-soft);padding:6px 12px;border-radius:999px}
+  .section{padding:96px 0}
+  .section-head{max-width:700px;margin:0 auto 52px;text-align:center}
+  .section-head h2{font-size:40px;line-height:1.15;margin:16px 0 14px;font-weight:800}
+  .section-head p{font-size:18px;color:var(--body)}
+  .mark{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--navy),var(--ink));display:inline-flex;align-items:center;justify-content:center;flex:none}
+
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .brand{display:inline-flex;align-items:center;gap:11px;font-weight:800;font-size:20px;text-decoration:none;color:var(--ink)}
+  .brand span.tld{color:var(--accent-dark);font-weight:700}
+  .nav-links{display:flex;gap:32px;list-style:none}
+  .nav-links a{text-decoration:none;font-size:15px;font-weight:500;color:var(--body)}
+
+  .hero{position:relative;overflow:hidden;background:radial-gradient(900px 500px at 90% -10%,rgba(14,159,110,.10),transparent 60%),linear-gradient(#fff,#f7f9fc);border-bottom:1px solid var(--line)}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:60px;align-items:center;padding:80px 0 88px}
+  .hero h1{font-size:58px;line-height:1.06;font-weight:800;margin:22px 0 20px}
+  .hero h1 em{font-style:normal;color:var(--accent-dark)}
+  .hero p.lead{font-size:19px;color:var(--body);max-width:580px}
+  .hero .slogan{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-size:21px;font-weight:700;color:#0b1730;letter-spacing:-.01em;margin:-6px 0 16px;padding-left:14px;border-left:4px solid #5fd3a5;line-height:1.35}
+  .hero-ctas{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+  .hero-notes{display:flex;gap:20px;margin-top:30px;flex-wrap:nowrap;white-space:nowrap;font-size:14px;color:var(--body);font-weight:500}
+  .hero-notes div{display:flex;align-items:center;gap:7px}
+  .check{width:18px;height:18px;border-radius:50%;background:var(--accent-soft);color:var(--accent-dark);display:inline-flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;flex:none}
+
+  .mock{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+  .mock-top{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--line);background:var(--slate)}
+  .mock-top strong{font-size:15px}
+  .mock-top .pill{font-size:12px;font-weight:600;color:var(--accent-dark);background:var(--accent-soft);padding:4px 10px;border-radius:999px}
+  .mail{display:flex;gap:14px;padding:15px 20px;border-bottom:1px solid #eef1f5}
+  .avatar{width:38px;height:38px;border-radius:50%;background:#e6eaf2;color:var(--navy);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;flex:none}
+  .mail .t{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+  .mail .t b{font-weight:600}
+  .mail .s{font-size:13.5px;color:var(--body)}
+  .tag{font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px;white-space:nowrap}
+  .tag.urgent{background:#fdecec;color:#c0392b}
+  .tag.quote{background:#fff4e0;color:#a8640a}
+  .tag.done{background:var(--accent-soft);color:var(--accent-dark)}
+  .mail .body{flex:1;min-width:0}
+  .cal{padding:16px 20px;border-bottom:1px solid #eef1f5;background:#fbfcfe}
+  .cal-head{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:600;color:var(--body);margin-bottom:10px}
+  .cal-row{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+  .slot{border:1px solid var(--line);border-radius:8px;padding:7px 6px;text-align:center;font-size:11.5px;color:var(--muted);background:#fff;line-height:1.3}
+  .slot b{display:block;font-size:12px;color:var(--ink)}
+  .slot.booked{background:var(--accent-soft);border-color:#bfe8d6;color:var(--accent-dark)}
+  .slot.booked b{color:var(--accent-dark)}
+  .review{display:flex;align-items:center;gap:12px;padding:16px 20px;background:var(--ink);color:#fff}
+  .review .sig{width:36px;height:36px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex:none}
+  .review b{font-size:14px;display:block}
+  .review span{font-size:12.5px;color:#b9c3d6}
+
+  .strip{padding:22px 0;border-bottom:1px solid var(--line)}
+  .strip .wrap{display:flex;justify-content:center;gap:44px;flex-wrap:wrap;color:var(--muted);font-size:14px;font-weight:600}
+  .strip span::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:10px;vertical-align:middle}
+
+  .services{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .card{border:1px solid var(--line);border-radius:18px;padding:36px;background:#fff;position:relative}
+  .card.alt{background:var(--slate)}
+  .tier{position:absolute;top:30px;right:30px;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:4px 11px;border-radius:999px;background:var(--slate);color:var(--body);border:1px solid var(--line)}
+  .card.alt .tier{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .icon{width:50px;height:50px;border-radius:13px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;margin-bottom:22px}
+  .card h3{font-size:24px;font-weight:700;margin-bottom:10px}
+  .card p{color:var(--body);font-size:16px}
+  .list{list-style:none;margin-top:20px;display:grid;gap:12px}
+  .list li{display:flex;gap:11px;font-size:15px;color:var(--ink)}
+  .highlight{margin-top:24px;padding:14px 16px;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:0 10px 10px 0;font-size:14.5px;font-weight:500;color:#0d4a35}
+  .card.alt .highlight{background:#fff}
+
+  .how{background:var(--ink);color:#fff}
+  .how .section-head h2{color:#fff}
+  .how .section-head p{color:#b9c3d6}
+  .how .eyebrow{background:rgba(14,159,110,.18);color:#5fd3a5}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .step{border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:28px 24px;background:rgba(255,255,255,.03)}
+  .step .n{font-family:"Plus Jakarta Sans";font-weight:800;font-size:14px;color:#5fd3a5;letter-spacing:.08em}
+  .step h3{font-size:19px;margin:12px 0 8px}
+  .step p{font-size:14.5px;color:#b9c3d6}
+
+  .pricing{background:var(--slate)}
+  .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1140px;margin:0 auto;align-items:stretch}
+  .plans .plan{padding:38px 28px}
+  @media (min-width:961px){
+    .plans .plan h3{min-height:2.6em}
+    .plans .plan .desc{min-height:2.9em}
+  }
+  .plan{background:#fff;border:1px solid var(--line);border-radius:18px;padding:38px 34px;display:flex;flex-direction:column;position:relative}
+  .plan.featured{background:var(--ink);color:#fff;border-color:var(--ink);box-shadow:var(--shadow)}
+  .plan .badge{position:absolute;top:-13px;left:34px;background:var(--accent);color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px;letter-spacing:.03em}
+  .plan h3{font-size:22px;font-weight:700}
+  .plan .desc{font-size:14.5px;color:var(--body);margin-top:6px}
+  .plan.featured .desc,.plan.featured .list li{color:#cfd6e4}
+  .price{margin:22px 0 6px;font-family:"Plus Jakarta Sans";font-weight:800;font-size:46px;letter-spacing:-.03em}
+  .price small{font-size:16px;font-weight:600;color:var(--muted);letter-spacing:0}
+  .plan.featured .price small{color:#9aa6bd}
+  .trial{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;margin:12px 0 2px;padding:6px 13px;border-radius:999px;background:var(--accent-soft);border:1px solid #bfe8d6;color:var(--accent-dark);font-size:13.5px;font-weight:700;letter-spacing:.01em}
+  .trial b{font-weight:800}
+  .plan.featured .trial{background:rgba(95,211,165,.16);border-color:rgba(95,211,165,.45);color:#5fd3a5}
+  .trial-banner{display:inline-flex;align-items:center;gap:8px;margin-top:20px;padding:9px 18px;border-radius:999px;background:var(--ink);color:#fff;font-size:15px;font-weight:700;box-shadow:var(--shadow)}
+  .trial-banner b{color:#5fd3a5}
+  .plan .list{flex:1;align-content:start}
+  .usage{display:flex;align-items:center;gap:10px;margin:14px 0 4px;padding:10px 14px;border-radius:12px;background:var(--slate);border:1px solid var(--line);color:var(--ink);line-height:1.25}
+  .usage .usage-num{font-family:"Plus Jakarta Sans",Inter,sans-serif;font-weight:800;font-size:22px;letter-spacing:-.02em;flex:none}
+  .usage .usage-txt{font-size:13.5px;font-weight:600;color:var(--body)}
+  .plan.featured .usage{background:rgba(95,211,165,.12);border-color:rgba(95,211,165,.4)}
+  .plan.featured .usage .usage-num{color:#5fd3a5}
+  .plan.featured .usage .usage-txt{color:#cfd6e4}
+  .plan .btn{margin-top:28px;width:100%}
+
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+  .contact h2{font-size:40px;line-height:1.15;font-weight:800;margin:16px 0 14px}
+  .contact p.lead{font-size:18px;color:var(--body)}
+  .contact-meta{margin-top:30px;display:grid;gap:14px;font-size:15px}
+  .contact-meta div{display:flex;gap:12px;align-items:center}
+  .contact-meta a{color:var(--accent-dark);font-weight:600;text-decoration:none}
+  form.quick{background:#fff;border:1px solid var(--line);border-radius:18px;padding:34px;box-shadow:var(--shadow)}
+  form.quick h3{font-size:21px;margin-bottom:4px}
+  form.quick .sub{font-size:14px;color:var(--muted);margin-bottom:22px}
+  label{display:block;font-size:13.5px;font-weight:600;margin:14px 0 6px}
+  input{width:100%;padding:13px 14px;border:1px solid #d5dbe5;border-radius:10px;font:inherit;font-size:15px;color:var(--ink);background:#fff}
+  form.quick .btn{width:100%;margin-top:22px;font-size:16px;padding:14px}
+  .fine{font-size:12.5px;color:var(--muted);text-align:center;margin-top:12px}
+
+  .book-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:36px 34px;box-shadow:var(--shadow);text-align:center}
+  .book-icon{width:54px;height:54px;border-radius:14px;background:var(--accent-soft);color:var(--accent-dark);display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+  .book-card h3{font-size:23px;font-weight:700;margin-bottom:4px}
+  .book-card .sub{font-size:14.5px;color:var(--muted);margin-bottom:22px}
+  .book-details{list-style:none;display:grid;gap:12px;text-align:left;background:var(--slate);border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin-bottom:24px}
+  .book-details li{display:flex;gap:11px;align-items:center;font-size:15px;color:var(--ink)}
+  .book-card .book-btn{width:100%;font-size:17px;padding:16px}
+  .prefer-email{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+  .prefer-email a{color:var(--accent-dark);font-weight:600;text-decoration:none}
+
+  footer{border-top:1px solid var(--line);padding:34px 0;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+  footer .foot-slogan{display:block;margin-top:4px;font-weight:700;color:var(--ink);font-family:"Plus Jakarta Sans",Inter,sans-serif}
+
+
+  .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .tcard{border:1px solid var(--line);border-radius:18px;padding:30px 26px;background:#fff}
+  .tcard .icon{width:46px;height:46px;margin-bottom:18px}
+  .tcard h3{font-size:19px;font-weight:700;margin-bottom:8px}
+  .tcard p{color:var(--body);font-size:14.5px}
+  .faq{max-width:860px;margin:56px auto 0}
+  .faq-title{font-size:26px;font-weight:800;text-align:center;margin-bottom:22px}
+  .faq details{border:1px solid var(--line);border-radius:14px;background:var(--slate);margin-bottom:12px;padding:0 22px}
+  .faq summary{cursor:pointer;list-style:none;font-weight:600;font-size:16px;padding:18px 0;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";font-size:22px;color:var(--accent-dark);font-weight:600;line-height:1}
+  .faq details[open] summary::after{content:"–"}
+  .faq details p{color:var(--body);font-size:15px;padding:0 0 18px}
+
+  .nda{margin-top:10px;font-weight:600;color:var(--accent-dark)!important;font-size:13.5px!important}
+  .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+  form.quick{position:relative}
+  .form-msg{margin-top:14px;padding:12px 14px;border-radius:10px;font-size:14.5px;font-weight:500;text-align:center}
+  .form-msg.ok{background:var(--accent-soft);color:#0d4a35}
+  .form-msg.err{background:#fdecec;color:#a1261b}
+  footer a{color:var(--accent-dark);text-decoration:none;font-weight:600}
+
+  @media (max-width:1024px) and (min-width:961px){
+    .plans{gap:16px}
+    .plans .plan{padding:34px 20px}
+    .plans .plan .btn{font-size:14px;padding-left:10px;padding-right:10px}
+  }
+  @media (max-width:960px){
+    .hero-grid,.services,.contact-grid,.plans{grid-template-columns:1fr}
+    .plans{max-width:520px}
+    .plans .plan{padding:38px 30px}
+    .trust-grid{grid-template-columns:1fr 1fr}
+    .steps{grid-template-columns:1fr 1fr}
+    .hero h1{font-size:42px}
+    .hero .slogan{font-size:18px}
+    .nav-links{display:none}
+    .hero-notes{flex-wrap:wrap;white-space:normal}
+  }
+
+  .btn-appstore{background:#0b1730;color:#fff;border-color:#0b1730;box-shadow:0 10px 24px -12px rgba(11,23,48,.75);padding:9px 20px 9px 16px;text-align:left;line-height:1.15}
+  .btn-appstore:hover{background:#12244a;border-color:#10b981}
+  .btn-appstore svg{flex:none;color:#fff}
+  .btn-appstore span{display:flex;flex-direction:column}
+  .btn-appstore small{font-size:11px;font-weight:600;color:#10b981;letter-spacing:.02em}
+  .nav .btn-appstore{display:none}
+  @media (max-width:520px){ header .nav > .btn-primary{font-size:12.5px;padding:9px 12px;line-height:1.2;max-width:150px;text-align:center} }
+  @media (min-width:1100px){ .nav .btn-appstore{display:inline-flex} }
+  .app-card{background:#0b1730;color:#fff;border-radius:18px;padding:36px 34px;box-shadow:var(--shadow);text-align:center}
+  .app-card .app-icon{width:54px;height:54px;border-radius:14px;background:rgba(16,185,129,.16);color:#10b981;display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+  .app-card h3{font-size:23px;font-weight:700;margin-bottom:4px;color:#fff}
+  .app-card .sub{font-size:14.5px;color:#b9c3d6;margin-bottom:22px}
+  .app-card .btn{width:100%;font-size:17px}
+  .app-card .fine{color:#b9c3d6}
+  .app-card .prefer-email{color:#b9c3d6;border-top-color:rgba(255,255,255,.14)}
+  .app-card .prefer-email a{color:#10b981}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18l-2 12H5L3 7z"/><path d="M8 12l3 3 5-6" stroke="#5fd3a5"/></svg></span>
+      ClearTray<span class="tld">.ca</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-primary" href="#pricing">Start 7-Day Free Trial — $0 Today</a>
+    <a class="btn btn-appstore" href="https://apps.apple.com/app/id6850361800" target="_blank" rel="noopener noreferrer"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.78c-.03-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.39 0 1.78.74 3 .72 1.24-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.69zM14.1 6.06c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.67 1.37-.59.68-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.69-1.28z"/></svg><span><small>Available on the App Store</small>Download Now</span></a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">🍁 Serving Durham Region · Pickering · Ajax &amp; across Canada</span>
+        <h1>Your inbox cleared.<br /><em>Your calendar booked.</em></h1>
+        <p class="slogan">Fast replies, drafted for you — sent only by you.</p>
+        <p class="lead">Done-for-you email management and appointment scheduling for busy Canadian small businesses — ClearTray sorts your incoming inquiries and drafts the replies for you, and nothing ever sends until you approve it yourself.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#pricing">Start 7-Day Free Trial — $0 Today</a>
+          <a class="btn btn-appstore" href="https://apps.apple.com/app/id6850361800" target="_blank" rel="noopener noreferrer"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.78c-.03-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.39 0 1.78.74 3 .72 1.24-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.69zM14.1 6.06c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.67 1.37-.59.68-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.69-1.28z"/></svg><span><small>Available on the App Store</small>Download Now</span></a>
+        </div>
+        <div class="hero-notes">
+          <div><span class="check">✓</span> You approve every reply</div>
+          <div><span class="check">✓</span> One-tap Approve &amp; Send</div>
+          <div><span class="check">✓</span> 7-Day Free Trial ($0 Today)</div>
+        </div>
+      </div>
+
+      <div class="mock" aria-hidden="true">
+        <div class="mock-top"><strong>Inbox &amp; Calendar · Today</strong><span class="pill">Managed by ClearTray</span></div>
+        <div class="mail">
+          <div class="avatar">MJ</div>
+          <div class="body"><div class="t"><b>Quote request — kitchen reno</b><span class="tag urgent">Urgent</span></div><div class="s">Can you come by Thursday for an estimate? Draft reply ready.</div></div>
+        </div>
+        <div class="mail">
+          <div class="avatar">SR</div>
+          <div class="body"><div class="t"><b>New booking inquiry</b><span class="tag quote">Lead</span></div><div class="s">Appointment booked for Tuesday at 2:00 PM.</div></div>
+        </div>
+        <div class="cal">
+          <div class="cal-head"><span>This week</span><span>Google Calendar synced</span></div>
+          <div class="cal-row">
+            <div class="slot"><b>Mon</b>9:00</div>
+            <div class="slot booked"><b>Tue</b>2:00 PM</div>
+            <div class="slot"><b>Wed</b>11:30</div>
+            <div class="slot booked"><b>Thu</b>10:00 AM</div>
+            <div class="slot"><b>Fri</b>3:30</div>
+          </div>
+        </div>
+        <div class="review">
+          <div class="sig"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <div><b>You approve every reply</b><span>Nothing sends until you tap Approve &amp; Send.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="strip">
+    <div class="wrap">
+      <span>Local trades</span><span>Restaurants</span><span>Salons &amp; barbers</span><span>Contractors</span><span>Clinics &amp; service shops</span>
+    </div>
+  </div>
+
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">What we do</span>
+        <h2>Two services. One clear goal: more time and more booked customers.</h2>
+        <p>Built for busy owners who'd rather be serving customers than buried in email and scheduling back-and-forth.</p>
+      </div>
+      <div class="services">
+        <div class="card">
+          <span class="tier">Starter</span>
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div>
+          <h3>Done-for-You Email Management</h3>
+          <p>We manage your inbox day to day so important messages never slip through the cracks.</p>
+          <ul class="list">
+            <li><span class="check">✓</span> Daily inbox triage and organization</li>
+            <li><span class="check">✓</span> Urgent quote and customer lead flags</li>
+            <li><span class="check">✓</span> Replies drafted in your tone</li>
+          </ul>
+          <div class="highlight">You review every draft and tap Approve &amp; Send yourself — nothing goes out without your approval.</div>
+        </div>
+        <div class="card alt">
+          <span class="tier">Premium</span>
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/><path d="M8 14l2.5 2.5L16 12"/></svg></div>
+          <h3>Calendar &amp; Meeting Scheduling</h3>
+          <p>Connect Google Calendar and your booking tools so new inquiries turn into booked appointments automatically — without back-and-forth emails.</p>
+          <ul class="list">
+            <li><span class="check">✓</span> Google Calendar and Google Meet scheduling</li>
+            <li><span class="check">✓</span> Appointment booking and rescheduling</li>
+            <li><span class="check">✓</span> Calendar follow-ups so no-shows and missed leads get caught</li>
+          </ul>
+          <div class="highlight">Every scheduling message waits for your approval — you review it and send it yourself in one tap.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section how" id="how">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">How it works</span>
+        <h2>Set it up once. Then let ClearTray handle it.</h2>
+        <p>ClearTray sorts and drafts automatically — and nothing sends until you approve it.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="n">01</div><h3>Start your free trial</h3><p>Pick Solo, Starter or Premium and start your 7-day free trial — $0 today.</p></div>
+        <div class="step"><div class="n">02</div><h3>We connect</h3><p>We learn your services and tone. On Starter, you simply forward customer inquiries to your dedicated ClearTray inbox — no password needed.</p></div>
+        <div class="step"><div class="n">03</div><h3>Triage &amp; schedule</h3><p>Your inbox is sorted, urgent leads flagged, replies drafted, and appointments booked.</p></div>
+        <div class="step"><div class="n">04</div><h3>You approve &amp; send</h3><p>Nothing ever sends without your approval. You review each draft and tap Approve &amp; Send yourself in seconds.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section pricing" id="pricing">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Pricing · CAD</span>
+        <h2>Simple, transparent pricing</h2>
+        <p>Start with Solo for small 1–2 person shops, choose Starter for email management, or add scheduling with Premium.</p>
+        <div class="trial-banner">✦ <b>7-Day Free Trial</b> · $0 Today — try ClearTray free for 7 days before you pay</div>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Solo — 1–2 Person Shops</h3>
+          <div class="desc">Built for 1–2 person local service shops</div>
+          <div class="price">$59.99 <small>CAD/mo</small></div>
+          <div class="trial">✓ <b>7-Day Free Trial</b> · $0 Today</div>
+          <div class="usage"><span class="usage-num">Up to 30</span><span class="usage-txt">AI-drafted customer replies per month</span></div>
+          <ul class="list">
+            <li><span class="check">✓</span> Zero-password email forwarding</li>
+            <li><span class="check">✓</span> Drafted replies you approve and send yourself</li>
+          </ul>
+          <a class="btn btn-primary" href="https://buy.stripe.com/14AbJ23CK63x5H79QzcMM0a" target="_blank" rel="noopener noreferrer">Start 7-Day Free Trial — $0 Today</a>
+          <div class="fine" style="margin-top:8px;font-size:13px;opacity:.8;text-align:center">$0 today · card required · cancel anytime before day 8</div>
+        </div>
+        <div class="plan">
+          <h3>Starter — Email Only</h3>
+          <div class="desc">Done-for-you email management</div>
+          <div class="price">$149 <small>CAD/mo</small></div>
+          <div class="trial">✓ <b>7-Day Free Trial</b> · $0 Today</div>
+          <div class="usage"><span class="usage-num">Up to 150</span><span class="usage-txt">AI-drafted customer replies per month</span></div>
+          <ul class="list">
+            <li><span class="check">✓</span> Daily inbox triage</li>
+            <li><span class="check">✓</span> Urgent lead alerts</li>
+            <li><span class="check">✓</span> Drafted replies you approve and send yourself</li>
+            <li><span class="check">✓</span> No email password required — just auto-forward inquiries</li>
+            <li><span class="check">✓</span> Pause or turn off forwarding in seconds</li>
+          </ul>
+          <a class="btn btn-primary" href="https://buy.stripe.com/dRm00k3CK8bF2uVbYHcMM08" target="_blank" rel="noopener noreferrer">Start 7-Day Free Trial — $0 Today</a>
+          <div class="fine" style="margin-top:8px;font-size:13px;opacity:.8;text-align:center">$0 today · card required · cancel anytime before day 8</div>
+        </div>
+        <div class="plan featured">
+          <span class="badge">Most Popular</span>
+          <h3>Premium — Email + Scheduling</h3>
+          <div class="desc">Everything in Starter, plus your calendar handled</div>
+          <div class="price">$249 <small>CAD/mo</small></div>
+          <div class="trial">✓ <b>7-Day Free Trial</b> · $0 Today</div>
+          <div class="usage"><span class="usage-num">Unlimited</span><span class="usage-txt">AI-drafted customer replies per month</span></div>
+          <ul class="list">
+            <li><span class="check">✓</span> Everything in Starter</li>
+            <li><span class="check">✓</span> Google Calendar &amp; Google Meet scheduling</li>
+            <li><span class="check">✓</span> Appointment booking &amp; rescheduling</li>
+            <li><span class="check">✓</span> Calendar follow-ups</li>
+          </ul>
+          <a class="btn btn-primary" href="https://buy.stripe.com/28EaEY5KS4ZtglLfaTcMM09" target="_blank" rel="noopener noreferrer">Start 7-Day Free Trial — $0 Today</a>
+          <div class="fine" style="margin-top:8px;font-size:13px;opacity:.8;text-align:center">$0 today · card required · cancel anytime before day 8</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="trust">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Trust &amp; Privacy</span>
+        <h2>Your business emails stay private — and under your control.</h2>
+        <p>Handing over customer conversations takes trust. That's why ClearTray is built so you share only what you choose, and can stop at any time.</p>
+      </div>
+      <div class="trust-grid">
+        <div class="tcard">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+          <h3>No password required</h3>
+          <p>On Starter, you never share your email password. You simply set up auto-forwarding so customer inquiries and quote requests go to your dedicated ClearTray inbox. Your personal and internal emails stay with you.</p>
+        </div>
+        <div class="tcard">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg></div>
+          <h3>Pause anytime, in seconds</h3>
+          <p>You're always in control. Turn forwarding off or pause it in seconds from your own email settings — no calls, no waiting, no lock-in.</p>
+        </div>
+        <div class="tcard">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Strict confidentiality</h3>
+          <p>All access is covered by strict confidentiality. Your customer information is used only to manage your inbox and scheduling — never shared or sold.</p>
+          <p class="nda">Confidentiality agreement (NDA) available on request.</p>
+        </div>
+        <div class="tcard">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 11l-3 3-1.5-1.5"/></svg></div>
+          <h3>You approve every draft yourself</h3>
+          <p>Nothing ever sends without your approval. ClearTray sorts incoming inquiries and drafts ready-to-send replies, then you review and tap Approve &amp; Send yourself in seconds — so you stay 100% in control of your customer emails.</p>
+        </div>
+      </div>
+
+      <div class="faq" id="faq">
+        <h3 class="faq-title">Common questions</h3>
+        <details open><summary>Why not just handle email ourselves?</summary><p>You absolutely can — but most owners lose hours each week to sorting, replying, and chasing quote requests, often after hours. ClearTray takes that work off your plate, flags the leads that matter, and makes sure fast, professional replies go out while you focus on serving customers.</p></details>
+        <details><summary>Do I have to share my email password?</summary><p>Not on Starter. You simply auto-forward customer inquiries and quote requests to your dedicated ClearTray inbox. We never need your password, and you can pause or turn forwarding off in seconds.</p></details>
+        <details><summary>Who sees my business emails?</summary><p>Only the customer inquiries you forward are ever used, and only to sort them and draft replies for you. Nothing is sent until you review and tap Approve &amp; Send yourself. Everything is covered by strict confidentiality, and your information is never shared or sold.</p></details>
+        <details><summary>Will anything be sent without being checked?</summary><p>No. Nothing ever sends without your approval — you review every draft and tap Approve &amp; Send yourself.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <span class="eyebrow">Get started</span>
+        <h2>Start your 7-day free trial — $0 today</h2>
+        <p class="lead">Choose Solo, Starter or Premium, add your card securely through Stripe, and pay nothing today. Cancel anytime before day 8. Serving local small businesses in Durham Region, Pickering, Ajax and across Canada.</p>
+        <div class="contact-meta">
+          <div><span class="check">✓</span> 7-day free trial — $0 today</div>
+          <div><span class="check">✓</span> Cancel anytime before day 8</div>
+          <div><span class="check">✓</span> No email password required to get started</div>
+          <div><span class="check">✓</span> Every reply waits for your one-tap approval</div>
+        </div>
+      </div>
+      <div class="app-card" id="download">
+        <div class="app-icon" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.78c-.03-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.39 0 1.78.74 3 .72 1.24-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.69zM14.1 6.06c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.67 1.37-.59.68-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.69-1.28z"/></svg></div>
+        <h3>Available on the App Store — Download Now</h3>
+        <div class="sub">Review and approve your drafted replies in one tap, right from your iPhone.</div>
+        <a class="btn btn-appstore" href="https://apps.apple.com/app/id6850361800" target="_blank" rel="noopener noreferrer"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.78c-.03-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.48.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.39 0 1.78.74 3 .72 1.24-.02 2.02-1.12 2.78-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.41-3.69zM14.1 6.06c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.67 1.37-.59.68-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.69-1.28z"/></svg><span><small>Available on the App Store</small>Download Now</span></a>
+        <div class="fine" style="margin-top:16px">Or start on the web:</div>
+        <a class="btn btn-primary" href="#pricing" style="margin-top:8px">Start 7-Day Free Trial — $0 Today</a>
+        <div class="prefer-email">Questions? <a href="mailto:hello@cleartray.ca">Write to hello@cleartray.ca</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 ClearTray.ca · Done-for-you email management &amp; appointment scheduling<span class="foot-slogan">Fast replies, drafted for you — sent only by you.</span></div>
+    <div><a href="mailto:hello@cleartray.ca">hello@cleartray.ca</a> · Durham Region, Ontario, Canada</div>
+    <div class="foot-links" style="display:flex;gap:18px;flex-wrap:wrap"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms</a><a href="/support">Support</a></div>
+  </div>
+</footer>
+
+
+</body>
+</html>
